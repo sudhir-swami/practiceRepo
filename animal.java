@@ -1,5 +1,8 @@
 class animalmain{
     System.out.println("this is animal parent class..!");
+    void sound(){
+        System.out.println("this is feature1..!");
+    }
     
 }
 public class animal extends animalmain {
