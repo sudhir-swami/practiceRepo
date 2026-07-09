@@ -3,6 +3,9 @@ class animalmain{
     void sound(){
         System.out.println("this is feature1..!");
     }
+    void eat(){
+        
+    }
     
 }
 public class animal extends animalmain {
